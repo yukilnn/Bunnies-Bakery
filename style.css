@@ -1,0 +1,153 @@
+body {
+	background-color: #FAF3E9;
+	width: 1000px;
+	text-align: center;
+	margin: 0 auto;
+	font-family: Arial;
+}
+
+ul {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	background-color: #594237;
+	display: flex;
+	justify-content: center;
+}
+
+ul li a {
+	display: block;
+	color: #FAF3E9;
+	padding: 18px 25px;
+	text-decoration: none;
+	font-size: 15px;
+}
+
+ul li a:hover {
+	background-color: #A87960;
+}
+
+#main {
+	background-color: #F2D6D3;
+	padding: 45px;
+	display: flex;
+	align-items: center;
+	justify-content: space-around;
+}
+
+#main h1 {
+	font-family: Georgia;
+	font-size: 42px;
+	color: #594237;
+	line-height: 1.3;
+}
+
+.hero-image {
+	width: 350px;
+	height: 260px;
+	object-fit: cover;
+	border-radius: 10px;
+}
+
+button {
+	padding: 12px 25px;
+	border-radius: 6px;
+	background-color: #634536;
+	color: white;
+	cursor: pointer;
+	font-size: 14px;
+	border: none;
+	margin: 15px;
+}
+
+button:hover {
+	background-color: #A87960;
+}
+
+.spacer {
+	height: 30px;
+	background-color: #594237;
+}
+
+#desserts {
+	background-color: #EFD9D5;
+	padding: 35px;
+}
+
+#desserts h2 {
+	font-family: Georgia;
+	color: #594237;
+	font-size: 32px;
+}
+
+.dessert-container {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 25px;
+}
+
+.dessert-image {
+	width: 280px;
+	height: 220px;
+	object-fit: cover;
+	border-radius: 10px;
+	transition: transform 0.3s;
+}
+
+.dessert-image:hover {
+	transform: scale(1.05);
+}
+
+#about {
+	padding: 40px;
+	background-color: #F7E8E5;
+}
+
+#about h2 {
+	font-family: Georgia;
+	color: #594237;
+	font-size: 32px;
+}
+
+.about-image {
+	width: 600px;
+	height: 280px;
+	object-fit: cover;
+	border-radius: 10px;
+}
+
+#visit {
+	height: 200px;
+	background-color: #E8D8C3;
+	padding: 20px;
+}
+
+.logo {
+	width: 120px;
+	height: 100px;
+	object-fit: contain;
+}
+
+#visit h2 {
+	color: #594237;
+	font-family: Georgia;
+}
+
+#footer {
+	background-color: #594237;
+	color: #FAF3E9;
+	height: 90px;
+	padding: 10px;
+}
+
+#desserts h3 {
+	font-family: Georgia;
+	color: #594237;
+	font-size: 18px;
+	margin-top: 12px;
+}
+
+.dessert-container>div {
+	padding: 10px;
+}
